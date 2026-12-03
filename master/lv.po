@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-20 13:54+0000\n"
-"PO-Revision-Date: 2026-11-23 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:56+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/dnf-"
 "master/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: dnf/automatic/emitter.py:32
 #, python-format
@@ -86,12 +86,12 @@ msgstr "Neizdevās iegūt systemd inhibitora bloķējumu: %s"
 #: dnf/automatic/main.py:205
 #, python-format
 msgid "Unknown configuration value: %s=%s in %s; %s"
-msgstr "Nezināma konfigurācijas vērtība: %s=%s failā %s; %s"
+msgstr "Nezināma konfigurācijas vērtība: %s=%s datnē %s; %s"
 
 #: dnf/automatic/main.py:209 dnf/conf/config.py:157
 #, python-format
 msgid "Unknown configuration option: %s = %s in %s"
-msgstr "Nezināma konfigurācijas opcija: %s = %s failā %s"
+msgstr "Nezināma konfigurācijas opcija: %s = %s datnē %s"
 
 #: dnf/automatic/main.py:285 dnf/cli/cli.py:376
 msgid "GPG check FAILED"
@@ -217,12 +217,12 @@ msgstr "Kešatmiņā esošās pakotnes var noņemt, izpildot „%s”."
 #: dnf/base.py:665
 #, python-format
 msgid "Invalid tsflag in config file: %s"
-msgstr "Nederīgs tsflag konfigurācijas failā: %s"
+msgstr "Nederīgs tsflag konfigurācijas datnē: %s"
 
 #: dnf/base.py:723
 #, python-format
 msgid "Failed to add groups file for repository: %s - %s"
-msgstr "Neizdevās pievienot grupu failu repozitorijam: %s - %s"
+msgstr "Neizdevās pievienot grupu datni repozitorijam: %s - %s"
 
 #: dnf/base.py:987
 msgid "Running transaction check"
@@ -265,9 +265,9 @@ msgstr "Prasības diskam:"
 #, python-brace-format
 msgid "At least {0}MB more space needed on the {1} filesystem."
 msgid_plural "At least {0}MB more space needed on the {1} filesystem."
-msgstr[0] "Failu sistēmā {1} nepieciešami vēl vismaz {0} MB."
-msgstr[1] "Failu sistēmā {1} nepieciešams vēl vismaz {0} MB."
-msgstr[2] "Failu sistēmā {1} nepieciešami vēl vismaz {0} MB."
+msgstr[0] "Datņu sistēmā {1} nepieciešami vēl vismaz {0} MB."
+msgstr[1] "Datņu sistēmā {1} nepieciešams vēl vismaz {0} MB."
+msgstr[2] "Datņu sistēmā {1} nepieciešami vēl vismaz {0} MB."
 
 #: dnf/base.py:1094
 msgid "Error Summary"
@@ -289,7 +289,7 @@ msgstr "Transakciju nevarēja sākt:"
 #: dnf/base.py:1184
 #, python-format
 msgid "Failed to remove transaction file %s"
-msgstr "Neizdevās noņemt transakcijas failu %s"
+msgstr "Neizdevās noņemt transakcijas datni %s"
 
 #: dnf/base.py:1266
 msgid "Some packages were not downloaded. Retrying."
@@ -404,7 +404,7 @@ msgstr "Pakotne %s nav instalēta, to nevar pārinstalēt."
 #: dnf/base.py:2171
 #, python-format
 msgid "File %s is a source package and cannot be updated, ignoring."
-msgstr "Fails %s ir pirmkoda pakotne, un to nevar atjaunināt; ignorē."
+msgstr "Datne %s ir pirmkoda pakotne, un to nevar atjaunināt; ignorē."
 
 #: dnf/base.py:2186
 #, python-format
@@ -598,12 +598,12 @@ msgstr "Negaidīta vides mainīgā vērtība: DNF_DISABLE_ALIASES=%s"
 #: dnf/cli/aliases.py:104 dnf/conf/config.py:526
 #, python-format
 msgid "Parsing file \"%s\" failed: %s"
-msgstr "Faila „%s” parsēšana neizdevās: %s"
+msgstr "Datnes „%s” parsēšana neizdevās: %s"
 
 #: dnf/cli/aliases.py:107
 #, python-format
 msgid "Cannot read file \"%s\": %s"
-msgstr "Nevar nolasīt failu „%s”: %s"
+msgstr "Nevar nolasīt datni „%s”: %s"
 
 #: dnf/cli/aliases.py:114 dnf/cli/aliases.py:128 dnf/cli/cli.py:877
 #: dnf/cli/cli.py:881 dnf/cli/commands/alias.py:107
@@ -695,8 +695,8 @@ msgid ""
 "packages commonly modify these directories."
 msgstr ""
 "Uz /usr tiks izveidots pagaidu pārklājums, kas pārstartējot tiks atmests. "
-"Ņemiet vērā, ka izmaiņas /etc un /var saglabāsies, un pakotnes šīs "
-"direktorijas bieži maina."
+"Ņemiet vērā, ka izmaiņas /etc un /var saglabāsies, un pakotnes šīs mapes "
+"bieži maina."
 
 #: dnf/cli/cli.py:260
 msgid ""
@@ -801,7 +801,7 @@ msgid ""
 "No matches found. If searching for a file, try specifying the full path or "
 "using a wildcard prefix (\"*/\") at the beginning."
 msgstr ""
-"Nekas nav atrasts. Ja meklējat failu, mēģiniet norādīt pilnu ceļu vai lietot "
+"Nekas nav atrasts. Ja meklējat datni, mēģiniet norādīt pilnu ceļu vai lietot "
 "aizstājējzīmes priedēkli („*/”) sākumā."
 
 #: dnf/cli/cli.py:744 dnf/cli/commands/shell.py:238
@@ -873,7 +873,7 @@ msgstr ""
 #: dnf/cli/cli.py:996
 #, python-brace-format
 msgid "Config file \"{}\" does not exist"
-msgstr "Konfigurācijas fails „{}” neeksistē"
+msgstr "Konfigurācijas datne „{}” neeksistē"
 
 #: dnf/cli/cli.py:1032
 msgid ""
@@ -1236,7 +1236,7 @@ msgstr "{} nodrošina {}, bet to nevar atrast"
 #: dnf/cli/commands/clean.py:68
 #, python-format
 msgid "Removing file %s"
-msgstr "Noņem failu %s"
+msgstr "Noņem datni %s"
 
 #: dnf/cli/commands/clean.py:87
 msgid "remove cached data"
@@ -1258,9 +1258,9 @@ msgstr "Kešatmiņa ir novecojusi"
 #, python-format
 msgid "%d file removed"
 msgid_plural "%d files removed"
-msgstr[0] "Noņemti %d faili"
-msgstr[1] "Noņemts %d fails"
-msgstr[2] "Noņemti %d faili"
+msgstr[0] "Noņemtas %d datnes"
+msgstr[1] "Noņemta %d datne"
+msgstr[2] "Noņemtas %d datnes"
 
 #: dnf/cli/commands/clean.py:122 dnf/lock.py:143
 #, python-format
@@ -1376,7 +1376,7 @@ msgstr "parādīt vai lietot transakciju vēsturi"
 
 #: dnf/cli/commands/history.py:66
 msgid "For the store command, file path to store the transaction to"
-msgstr "Komandai store — faila ceļš, kur saglabāt transakciju"
+msgstr "Komandai store — datnes ceļš, kur saglabāt transakciju"
 
 #: dnf/cli/commands/history.py:68
 msgid ""
@@ -1412,11 +1412,11 @@ msgstr ""
 
 #: dnf/cli/commands/history.py:101
 msgid "No transaction file name given."
-msgstr "Nav dots transakcijas faila nosaukums."
+msgstr "Nav dots transakcijas datnes nosaukums."
 
 #: dnf/cli/commands/history.py:103
 msgid "More than one argument given as transaction file name."
-msgstr "Kā transakcijas faila nosaukums dots vairāk nekā viens arguments."
+msgstr "Kā transakcijas datnes nosaukums dots vairāk nekā viens arguments."
 
 #: dnf/cli/commands/history.py:123 dnf/cli/commands/history.py:132
 msgid "No transaction ID or package name given."
@@ -1532,7 +1532,7 @@ msgstr "Nevar atrast atbilsmi"
 #: dnf/cli/commands/install.py:137
 #, python-format
 msgid "Not a valid rpm file path: %s"
-msgstr "Nav derīgs rpm faila ceļš: %s"
+msgstr "Nav derīgs rpm datnes ceļš: %s"
 
 #: dnf/cli/commands/install.py:172
 #, python-brace-format
@@ -1545,7 +1545,7 @@ msgstr "ģenerēt metadatu kešatmiņu"
 
 #: dnf/cli/commands/makecache.py:47
 msgid "Making cache files for all metadata files."
-msgstr "Veido kešatmiņas failus visiem metadatu failiem."
+msgstr "Veido kešatmiņas datnes visām metadatu datnēm."
 
 #: dnf/cli/commands/mark.py:38
 msgid "mark or unmark installed packages as installed by user."
@@ -1856,7 +1856,7 @@ msgstr "Repo izslēgtās     : "
 
 #: dnf/cli/commands/repolist.py:235
 msgid "Repo-filename      : "
-msgstr "Repo faila nosauk. : "
+msgstr "Repo datnes nosauk. : "
 
 #. Work out the first (id) and last (enabled/disabled/count),
 #. then chop the middle (name)...
@@ -1912,7 +1912,7 @@ msgid ""
 "package provides and files REQ"
 msgstr ""
 "rādīt rezultātus, kas pieprasa, iesaka, papildina, uzlabo vai rekomendē REQ "
-"pakotnes nodrošinājumus un failus"
+"pakotnes nodrošinājumus un datnes"
 
 #: dnf/cli/commands/repoquery.py:141
 msgid "show only results that obsolete REQ"
@@ -1924,7 +1924,7 @@ msgstr "rādīt tikai rezultātus, kas nodrošina REQ"
 
 #: dnf/cli/commands/repoquery.py:147
 msgid "shows results that requires package provides and files REQ"
-msgstr "rādīt rezultātus, kas pieprasa REQ pakotnes nodrošinājumus un failus"
+msgstr "rādīt rezultātus, kas pieprasa REQ pakotnes nodrošinājumus un datnes"
 
 #: dnf/cli/commands/repoquery.py:150
 msgid "show only results that recommend REQ"
@@ -1944,7 +1944,7 @@ msgstr "rādīt tikai rezultātus, kas papildina REQ"
 
 #: dnf/cli/commands/repoquery.py:162
 msgid "check non-explicit dependencies (files and Provides); default"
-msgstr "pārbaudīt neeksplicītās atkarības (failus un Provides); noklusējums"
+msgstr "pārbaudīt neeksplicītās atkarības (datnes un Provides); noklusējums"
 
 #: dnf/cli/commands/repoquery.py:164
 msgid "check dependencies exactly as given, opposite of --alldeps"
@@ -1992,7 +1992,7 @@ msgstr "rādīt detalizētu informāciju par pakotni"
 
 #: dnf/cli/commands/repoquery.py:187
 msgid "show list of files in the package"
-msgstr "rādīt pakotnes failu sarakstu"
+msgstr "rādīt pakotnes datņu sarakstu"
 
 #: dnf/cli/commands/repoquery.py:190
 msgid "show package source RPM name"
@@ -2182,7 +2182,7 @@ msgstr "%a, %Y-%m-%d"
 #: dnf/cli/commands/repoquery.py:357
 #, python-brace-format
 msgid "Package {} contains no files"
-msgstr "Pakotne {} nesatur nevienu failu"
+msgstr "Pakotne {} nesatur nevienu datni"
 
 #: dnf/cli/commands/repoquery.py:575
 #, python-brace-format
@@ -2586,7 +2586,7 @@ msgstr "Nopietnība"
 
 #: dnf/cli/commands/updateinfo.py:358
 msgid "Files"
-msgstr "Faili"
+msgstr "Datnes"
 
 #: dnf/cli/commands/updateinfo.py:358 dnf/cli/output.py:1657
 #: dnf/cli/output.py:1659 dnf/util.py:616
@@ -2623,7 +2623,7 @@ msgstr "Pārtraukts."
 
 #: dnf/cli/main.py:118
 msgid "No read/execute access in current directory, moving to /"
-msgstr "Pašreizējā direktorijā nav lasīšanas/izpildes piekļuves, pāriet uz /"
+msgstr "Pašreizējā mapē nav lasīšanas/izpildes piekļuves, pāriet uz /"
 
 #: dnf/cli/main.py:148
 #, python-brace-format
@@ -2654,12 +2654,12 @@ msgstr " vai „{}”, lai lietotu ne tikai labākās kandidātpakotnes"
 #: dnf/cli/main.py:167
 #, python-brace-format
 msgid "try to add '{}' to load additional filelists metadata"
-msgstr "mēģiniet pievienot „{}”, lai ielādētu papildu failu sarakstu metadatus"
+msgstr "mēģiniet pievienot „{}”, lai ielādētu papildu datņu sarakstu metadatus"
 
 #: dnf/cli/main.py:170
 #, python-brace-format
 msgid " or '{}' to load additional filelists metadata"
-msgstr " vai „{}”, lai ielādētu papildu failu sarakstu metadatus"
+msgstr " vai „{}”, lai ielādētu papildu datņu sarakstu metadatus"
 
 #: dnf/cli/main.py:187
 msgid "Dependencies resolved."
@@ -2689,7 +2689,7 @@ msgstr "Vispārīgās {prog} opcijas"
 
 #: dnf/cli/option_parser.py:174
 msgid "config file location"
-msgstr "konfigurācijas faila atrašanās vieta"
+msgstr "konfigurācijas datnes atrašanās vieta"
 
 #: dnf/cli/option_parser.py:177
 msgid "quiet operation"
@@ -2726,17 +2726,17 @@ msgstr "atspējot spraudņus pēc nosaukuma"
 
 #: dnf/cli/option_parser.py:199
 msgid "override the value of $releasever in config and repo files"
-msgstr "pārrakstīt $releasever vērtību konfigurācijas un repozitoriju failos"
+msgstr "pārrakstīt $releasever vērtību konfigurācijas un repozitoriju datnēs"
 
 #: dnf/cli/option_parser.py:202
 msgid "override the value of $releasever_major in config and repo files"
 msgstr ""
-"pārrakstīt $releasever_major vērtību konfigurācijas un repozitoriju failos"
+"pārrakstīt $releasever_major vērtību konfigurācijas un repozitoriju datnēs"
 
 #: dnf/cli/option_parser.py:205
 msgid "override the value of $releasever_minor in config and repo files"
 msgstr ""
-"pārrakstīt $releasever_minor vērtību konfigurācijas un repozitoriju failos"
+"pārrakstīt $releasever_minor vērtību konfigurācijas un repozitoriju datnēs"
 
 #: dnf/cli/option_parser.py:209
 msgid "set arbitrary config and repo options"
@@ -2776,7 +2776,7 @@ msgstr "atkļūdošanas izvades līmenis"
 
 #: dnf/cli/option_parser.py:238
 msgid "dumps detailed solving results into files"
-msgstr "izmest detalizētus atrisināšanas rezultātus failos"
+msgstr "izmest detalizētus atrisināšanas rezultātus datnēs"
 
 #: dnf/cli/option_parser.py:242
 msgid "show duplicates, in repos, in list/search commands"
@@ -2886,7 +2886,7 @@ msgstr "atrisināt tikai uz IPv6 adresēm"
 
 #: dnf/cli/option_parser.py:321
 msgid "set directory to copy packages to"
-msgstr "iestatīt direktoriju, kurā kopēt pakotnes"
+msgstr "iestatīt mapi, kurā kopēt pakotnes"
 
 #: dnf/cli/option_parser.py:324
 msgid "only download packages"
@@ -3167,7 +3167,7 @@ msgstr "Atbilsme no:"
 #: dnf/cli/output.py:822
 #, python-format
 msgid "Filename    : %s"
-msgstr "Faila nosauk.: %s"
+msgstr "Datnes nosauk.: %s"
 
 #: dnf/cli/output.py:847
 #, python-format
@@ -3784,7 +3784,7 @@ msgstr "Kļūda, parsējot „%s”: %s"
 #: dnf/conf/config.py:150
 #, python-format
 msgid "Invalid configuration value: %s=%s in %s; %s"
-msgstr "Nederīga konfigurācijas vērtība: %s=%s failā %s; %s"
+msgstr "Nederīga konfigurācijas vērtība: %s=%s datnē %s; %s"
 
 #: dnf/conf/config.py:193
 #, python-brace-format
@@ -3794,7 +3794,7 @@ msgstr "Nevar iestatīt „{}” uz „{}”: {}"
 #: dnf/conf/config.py:243
 #, python-brace-format
 msgid "Could not set cachedir: {}"
-msgstr "Nevarēja iestatīt kešatmiņas direktoriju: {}"
+msgstr "Nevarēja iestatīt kešatmiņas mapi: {}"
 
 #: dnf/conf/config.py:293
 #, python-brace-format
@@ -3802,7 +3802,7 @@ msgid ""
 "Configuration file URL \"{}\" could not be downloaded:\n"
 "  {}"
 msgstr ""
-"Konfigurācijas faila URL „{}” nevarēja lejupielādēt:\n"
+"Konfigurācijas datnes URL „{}” nevarēja lejupielādēt:\n"
 "  {}"
 
 #: dnf/conf/config.py:376 dnf/conf/config.py:412
@@ -3873,12 +3873,12 @@ msgstr "Repozitorija „{}” konfigurācijā trūkst nosaukuma, lieto ID."
 #: dnf/conf/read.py:112
 #, python-brace-format
 msgid "Parsing file \"{}\" failed: {}"
-msgstr "Faila „{}” parsēšana neizdevās: {}"
+msgstr "Datnes „{}” parsēšana neizdevās: {}"
 
 #: dnf/conf/substitutions.py:85
 #, python-brace-format
 msgid "Error when parsing a variable from file '{0}': {1}"
-msgstr "Kļūda, parsējot mainīgo no faila „{0}”: {1}"
+msgstr "Kļūda, parsējot mainīgo no datnes „{0}”: {1}"
 
 #: dnf/crypto.py:65
 #, python-format
@@ -3977,7 +3977,7 @@ msgstr "Ar delta pārbūvētā RPM kontrolsumma neatbilst"
 
 #: dnf/drpm.py:148
 msgid "done"
-msgstr "pabeigts"
+msgstr "gatavs"
 
 #: dnf/exceptions.py:116
 msgid "Problems in request:"
@@ -4020,9 +4020,9 @@ msgid ""
 "Ensure no other dnf/yum process is running and remove the lock file manually "
 "or run systemd-tmpfiles --remove dnf.conf."
 msgstr ""
-"Atrasts nepareizi veidots bloķēšanas fails: %s.\n"
+"Atrasts nepareizi veidota bloķēšanas datne: %s.\n"
 "Pārliecinieties, ka nedarbojas neviens cits dnf/yum process, un noņemiet "
-"bloķēšanas failu pašrocīgi vai izpildiet systemd-tmpfiles --remove dnf.conf."
+"bloķēšanas datni pašrocīgi vai izpildiet systemd-tmpfiles --remove dnf.conf."
 
 #: dnf/module/__init__.py:25
 #, python-brace-format
@@ -4234,7 +4234,7 @@ msgstr "Nav atbilsmes pakotnei {}"
 #: dnf/persistor.py:52
 #, python-format
 msgid "%s is empty file"
-msgstr "%s ir tukšs fails"
+msgstr "%s ir tukša datne"
 
 #: dnf/persistor.py:89
 #, python-format
@@ -4257,7 +4257,7 @@ msgstr "Neizdevās noteikt pēdējās makecache reizes laiku."
 #: dnf/plugin.py:63
 #, python-format
 msgid "Parsing file failed: %s"
-msgstr "Faila parsēšana neizdevās: %s"
+msgstr "Datnes parsēšana neizdevās: %s"
 
 #: dnf/plugin.py:144
 #, python-format
@@ -4303,11 +4303,11 @@ msgstr "Pievienots repozitorijs %s no %s"
 #: dnf/rpm/miscutils.py:31
 #, python-format
 msgid "Using rpmkeys executable at %s to verify signatures"
-msgstr "Parakstu pārbaudei lieto rpmkeys izpildāmo failu %s"
+msgstr "Parakstu pārbaudei lieto rpmkeys izpildāmo datni %s"
 
 #: dnf/rpm/miscutils.py:69
 msgid "Cannot find rpmkeys executable to verify signatures."
-msgstr "Nevar atrast rpmkeys izpildāmo failu parakstu pārbaudei."
+msgstr "Nevar atrast rpmkeys izpildāmo datni parakstu pārbaudei."
 
 #: dnf/rpm/transaction.py:70
 msgid "The openDB() function cannot open rpm database."
@@ -4380,7 +4380,7 @@ msgstr "Sagatavo"
 msgid ""
 "The following problems occurred while replaying the transaction from file "
 "\"{filename}\":"
-msgstr "Atkārtojot transakciju no faila „{filename}”, radās šīs problēmas:"
+msgstr "Atkārtojot transakciju no datnes „{filename}”, radās šīs problēmas:"
 
 #: dnf/transaction_sr.py:67
 msgid "The following problems occurred while running a transaction:"
@@ -4529,7 +4529,7 @@ msgid ""
 "pulled into the transaction."
 msgstr ""
 "Transakcijā tika ievilkta pakotnes nevra „{nevra}”, kuras nav transakcijas "
-"failā."
+"datnē."
 
 #: dnf/util.py:418 dnf/util.py:420
 msgid "Problem"
