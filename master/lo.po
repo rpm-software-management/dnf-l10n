@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-20 13:54+0000\n"
+"POT-Creation-Date: 2026-12-08 10:43+0000\n"
 "PO-Revision-Date: 2026-05-06 19:59+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/dnf/dnf-"
@@ -2522,7 +2522,7 @@ msgid "Files"
 msgstr "ໄຟລ໌"
 
 #: dnf/cli/commands/updateinfo.py:358 dnf/cli/output.py:1657
-#: dnf/cli/output.py:1659 dnf/util.py:616
+#: dnf/cli/output.py:1659 dnf/util.py:617
 msgid "Installed"
 msgstr "ຕິດຕັ້ງແລ້ວ"
 
@@ -3398,11 +3398,11 @@ msgstr "ບໍ່ໄດ້ລະບຸໄອດີທຸລະກຳ ຫຼື �
 msgid "Erased"
 msgstr "ລຶບອອກແລ້ວ"
 
-#: dnf/cli/output.py:1658 dnf/cli/output.py:1839 dnf/util.py:615
+#: dnf/cli/output.py:1658 dnf/cli/output.py:1839 dnf/util.py:616
 msgid "Downgraded"
 msgstr "ດາວເກຣດແລ້ວ"
 
-#: dnf/cli/output.py:1658 dnf/cli/output.py:1841 dnf/util.py:614
+#: dnf/cli/output.py:1658 dnf/cli/output.py:1841 dnf/util.py:615
 msgid "Upgraded"
 msgstr "ອັບເກຣດແລ້ວ"
 
@@ -3645,12 +3645,12 @@ msgstr "    ເລີ່ມເມື່ອ: %s - %s ທີ່ແລ້ວ"
 msgid "    State  : %s"
 msgstr "    ສະຖານະ  : %s"
 
-#: dnf/comps.py:195 dnf/comps.py:692 dnf/comps.py:706
+#: dnf/comps.py:195 dnf/comps.py:704 dnf/comps.py:718
 #, python-format
 msgid "Module or Group '%s' is not installed."
 msgstr "ໂມດູນ ຫຼື ກຸ່ມ '%s' ບໍ່ໄດ້ຖືກຕິດຕັ້ງ."
 
-#: dnf/comps.py:197 dnf/comps.py:708
+#: dnf/comps.py:197 dnf/comps.py:720
 #, python-format
 msgid "Module or Group '%s' is not available."
 msgstr "ໂມດູນ ຫຼື ກຸ່ມ '%s' ບໍ່ມີໃຫ້ໃຊ້."
@@ -4415,70 +4415,70 @@ msgid ""
 "pulled into the transaction."
 msgstr "ແພັກເກດ nevra \"{nevra}\" ທີ່ບໍ່ມີໃນໄຟລ໌ທຸລະກຳ ຖືກດຶງເຂົ້າສູ່ການທຸລະກຳ."
 
-#: dnf/util.py:418 dnf/util.py:420
+#: dnf/util.py:419 dnf/util.py:421
 msgid "Problem"
 msgstr "ບັນຫາ"
 
-#: dnf/util.py:471
+#: dnf/util.py:472
 #, python-brace-format
 msgid "TransactionItem not found for key: {}"
 msgstr "ບໍ່ພົບ TransactionItem ສຳລັບຄີ: {}"
 
-#: dnf/util.py:481
+#: dnf/util.py:482
 #, python-brace-format
 msgid "TransactionSWDBItem not found for key: {}"
 msgstr "ບໍ່ພົບ TransactionSWDBItem ສຳລັບຄີ: {}"
 
-#: dnf/util.py:484
+#: dnf/util.py:485
 msgid "Errors occurred during transaction."
 msgstr "ເກີດຂໍ້ຜິດພາດລະຫວ່າງການເຮັດທຸລະກຳ."
 
-#: dnf/util.py:620
+#: dnf/util.py:621
 msgid "Reinstalled"
 msgstr "ຕິດຕັ້ງໃໝ່ແລ້ວ"
 
-#: dnf/util.py:621
+#: dnf/util.py:622
 msgid "Skipped"
 msgstr "ຂ້າມແລ້ວ"
 
-#: dnf/util.py:622
+#: dnf/util.py:623
 msgid "Removed"
 msgstr "ລຶບອອກແລ້ວ"
 
-#: dnf/util.py:625
+#: dnf/util.py:626
 msgid "Failed"
 msgstr "ລົ້ມເຫຼວ"
 
 #. returns <name-unset> for everything that evaluates to False (None, empty..)
-#: dnf/util.py:634
+#: dnf/util.py:635
 msgid "<name-unset>"
 msgstr "<ບໍ່ໄດ້ຕັ້ງຊື່>"
 
-#: dnf/util.py:651
+#: dnf/util.py:652
 msgid "Not running on a bootc system."
 msgstr "ບໍ່ໄດ້ເຮັດວຽກໃນລະບົບ bootc."
 
-#: dnf/util.py:704
+#: dnf/util.py:725
 #, python-format
 msgid "%s: command not found."
 msgstr "%s: ບໍ່ພົບຄຳສັ່ງ."
 
-#: dnf/util.py:706
+#: dnf/util.py:727
 #, python-format
 msgid "Failed to mount %s as read/write: %s"
 msgstr "ບໍ່ສາມາດເມົາທ໌ %s ເປັນ read/write ໄດ້: %s"
 
-#: dnf/util.py:715
+#: dnf/util.py:736
 #, python-format
 msgid "%s: command not found. Is this a bootc system?"
 msgstr "%s: ບໍ່ພົບຄຳສັ່ງ. ນີ້ແມ່ນລະບົບ bootc ຫຼື ບໍ່?"
 
-#: dnf/util.py:717
+#: dnf/util.py:738
 #, python-format
 msgid "Failed to unlock system: %s"
 msgstr "ປົດລັອກລະບົບບໍ່ສຳເລັດ: %s"
 
-#: dnf/util.py:731
+#: dnf/util.py:752
 #, python-format
 msgid "Unhandled bootc unlocked state: %s"
 msgstr "ບໍ່ສາມາດຈັດການສະຖານະປົດລັອກຂອງ bootc ໄດ້: %s"
