@@ -8,14 +8,14 @@
 # Yi-Jyun Pan <pan93412@gmail.com>, 2020.
 # Anonymous <noreply@weblate.org>, 2020.
 # Chen Yang Wang <young20050727@gmail.com>, 2025.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-14 17:07+0000\n"
-"PO-Revision-Date: 2025-05-05 13:20+0000\n"
-"Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 10:37+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/dnf/dnf-master/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.11.3\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: dnf/automatic/emitter.py:32
 #, python-format
@@ -82,12 +82,12 @@ msgstr "無法執行「%s」命令：已回傳 %d"
 
 #: dnf/automatic/main.py:57
 msgid "dbus module is not available, skipping systemd inhibitor lock"
-msgstr ""
+msgstr "dbus 模組不可用，跳過 systemd 抑制器鎖定"
 
 #: dnf/automatic/main.py:71
 #, python-format
 msgid "Failed to acquire systemd inhibitor lock: %s"
-msgstr ""
+msgstr "無法取得 systemd 抑制器鎖：%s"
 
 #: dnf/automatic/main.py:205
 #, python-format
@@ -439,6 +439,8 @@ msgid ""
 "either mark it as user-installed or change protected_packages configuration "
 "option."
 msgstr ""
+"不需要的受保護套件：無法移除 %s（及其依賴項），請將其標記為「使用者安裝」或變"
+"更 protected_packages 設定選項。"
 
 #: dnf/base.py:2430 dnf/cli/cli.py:499
 #, python-format
@@ -679,12 +681,16 @@ msgid ""
 "inconsistencies when the transient overlay on /usr is discarded. See the "
 "usr_drift_protected_paths configuration option for more information."
 msgstr ""
+"此操作將修改以下路徑，當 /usr 上的暫時性覆蓋層被移除時，可能會導致不一致的情"
+"況。有關詳細資訊，請參閱 usr_drift_protected_paths 配置選項。"
 
 #: dnf/cli/cli.py:267
 msgid ""
 "Operation aborted. Pass --setopt=usr_drift_protected_paths= to disable this "
 "check and proceed anyway."
 msgstr ""
+"操作已中止。若要停用此檢查並繼續執行，請傳入 --"
+"setopt=usr_drift_protected_paths= 參數。"
 
 #: dnf/cli/cli.py:272
 msgid "Transient transactions are only supported on bootc systems."
@@ -1600,7 +1606,7 @@ msgstr "列出屬於模組的軟體包"
 msgid ""
 "Interact with Modules. WARNING: modularity is deprecated, and functionality "
 "will be removed in a future release of DNF5."
-msgstr ""
+msgstr "與模組互動。警告：模組化功能已遭廢棄，相關功能將於 DNF5 的未來版本中移除。"
 
 #: dnf/cli/commands/module.py:368
 msgid "show only enabled modules"
@@ -1630,7 +1636,7 @@ msgstr "模組規格"
 msgid ""
 "WARNING: modularity is deprecated, and functionality will be removed in a "
 "future release of DNF5."
-msgstr ""
+msgstr "警告：模組化功能已遭廢棄，相關功能將於 DNF5 的未來版本中移除。"
 
 #: dnf/cli/commands/module.py:415
 #, python-brace-format
@@ -1755,7 +1761,7 @@ msgstr "軟體庫可用軟體包       : "
 
 #: dnf/cli/commands/repolist.py:194
 msgid "Repo-unique-NEVRAs : "
-msgstr ""
+msgstr "軟體庫-unique-NEVRAs : "
 
 #: dnf/cli/commands/repolist.py:195
 msgid "Repo-size          : "
@@ -3489,7 +3495,7 @@ msgstr "命令列    ："
 
 #: dnf/cli/output.py:1786
 msgid "Persistence    :"
-msgstr ""
+msgstr "堅持    ："
 
 #: dnf/cli/output.py:1796 dnf/cli/output.py:1798
 msgid "Comment        :"
@@ -3742,10 +3748,9 @@ msgid "Repo %s did not have a %s attr. before setopt"
 msgstr "%s 軟體庫未在 setopt 之前設定 %s 特性"
 
 #: dnf/conf/read.py:59
-#, fuzzy, python-format
-#| msgid "Warning: failed loading '%s', skipping."
+#, python-format
 msgid "Warning: failed loading '%s', skipping: %s."
-msgstr "警告：「%s」載入失敗，略過。"
+msgstr "警告：「%s」載入失敗，略過: %s ."
 
 #: dnf/conf/read.py:71
 #, python-brace-format
@@ -4320,12 +4325,12 @@ msgstr "對於 rpm nevra \"{nevra}\" 軟體包原因 \"{reason}\" 的非預期�
 #: dnf/transaction_sr.py:296
 #, python-brace-format
 msgid "Cannot parse NEVRA for package \"{nevra}\"."
-msgstr ""
+msgstr "無法解析套件「{nevra}」的 NEVRA 格式。"
 
 #: dnf/transaction_sr.py:320
 #, python-brace-format
 msgid "Cannot find rpm nevra \"{nevra}\"."
-msgstr ""
+msgstr "找不到 nevra 的 rpm 套件「{nevra}」。"
 
 #: dnf/transaction_sr.py:335
 #, python-brace-format
